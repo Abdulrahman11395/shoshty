@@ -1,2 +1,2 @@
 # shoshty
-A little story of 
+A little story of Us
